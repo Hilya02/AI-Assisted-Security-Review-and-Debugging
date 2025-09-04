@@ -1,0 +1,5 @@
+{
+  "name": "AI Code Security Auditor",
+  "description": "An intelligent application that leverages AI to perform security audits on codebases. It identifies vulnerabilities, explains their impact, and suggests remediation steps to help developers write more secure code.",
+  "requestFramePermissions": []
+}
